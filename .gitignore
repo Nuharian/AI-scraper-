@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# API Keys and Secrets
+.env
+*.key
+*_key.txt
+
+# Output files
+enriched_leads.csv
+*.csv
+!targets.csv
+
+# Test files
+test_*.py
+*_response.html
+google_response.html
+bing_response.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
