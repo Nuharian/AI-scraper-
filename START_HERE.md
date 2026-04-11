@@ -13,7 +13,7 @@ In the popup on your screen, click the blue button that says:
 Copy API Key
 ```
 
-You'll get something like: `263c1315-6b84-4a31-8763-5cf7079c21e`
+You'll get something like: `your-api-key-here`
 
 ### 2️⃣ Get Gemini API Key (1 minute)
 

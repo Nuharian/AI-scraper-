@@ -8,18 +8,25 @@ env/
 venv/
 ENV/
 
-# API Keys and Secrets
+# API Keys and Secrets - NEVER COMMIT THESE!
 .env
 *.key
 *_key.txt
+**/*API_KEY*
+**/*api_key*
+**/*token*
+
+# Test files that might contain keys
+test_*.py
+check_env.py
+find_profile.py
 
 # Output files
 enriched_leads.csv
 *.csv
 !targets.csv
 
-# Test files
-test_*.py
+# HTML responses
 *_response.html
 google_response.html
 bing_response.html

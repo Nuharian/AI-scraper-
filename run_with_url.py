@@ -8,8 +8,8 @@ from parser_module import extract_profile_data
 from ai_classifier_module import classify_role
 
 # Set environment variables
-os.environ['BRIGHTDATA_API_KEY'] = '263c1315-6b84-4a31-8763-5cf7f079c21e'
-os.environ['GEMINI_API_KEY'] = 'AIzaSyD25cyRKRb87yB_EfhjM42LSTVGXxu4yg8'
+os.environ['BRIGHTDATA_API_KEY'] = 'your_brightdata_key_here'
+os.environ['GEMINI_API_KEY'] = 'your_gemini_key_here'
 
 # Your LinkedIn URL - REPLACE THIS with your actual URL
 linkedin_url = "https://www.linkedin.com/in/YOUR-PROFILE-URL-HERE"
